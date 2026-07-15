@@ -1,0 +1,51 @@
+.frame{
+    padding: 50px;
+    border: blue 1px solid;
+
+}
+.box{
+    width: 23%;
+    float: left;
+    border: 1px silver solid;
+    margin: 5px 5px;
+}
+img{
+    width: 98%;
+    margin: 5px 3px ;
+}
+.clearfix{
+    clear: both;
+}
+h4{
+    margin: 5px 5px;
+}
+p{
+    margin: 5px 5px;
+}
+.old{
+    text-decoration: line-through;
+    font-size: 13px;
+    color: red;
+}
+button{
+    color: white;
+    width: 88%;
+    background-color: blue;
+    padding: 10px 10px;
+    border: 1px blue solid;
+    float: left;
+}
+.new{
+    color: green;
+    margin: 2px 5px;
+}
+i{
+border: 1px blue solid;
+padding: 10px 10px;
+margin: 0;
+float: left;
+color: blue;
+}
+.cart{
+    margin: 3px 3px;
+}
